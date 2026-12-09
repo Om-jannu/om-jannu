@@ -67,8 +67,8 @@ $ git log --oneline
 ddf9b87 packurbag: Release 1.3.0: document preview, lighter app, website redesign  (2d)
 7811d56 packurbag: fix(android): use path="." in data extraction rules so release lint …  (3d)
 d7cc2b8 create-fs-app: chore: cleanup and CI that runs only what changed  (3d)
-15233ba create-fs-app: fix(templates): vitest 3.2 so npm 10 on Node 22 can install; app…  (3d)
-# live · updated 2026-12-09 03:37 UTC
+15233ba create-fs-app: fix(templates): vitest 3.2 so npm 10 on Node 22 can install; app…  (4d)
+# live · updated 2026-12-09 10:17 UTC
 ```
 <!-- COMMITS:END -->
 
