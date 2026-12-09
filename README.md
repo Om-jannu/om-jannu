@@ -26,6 +26,41 @@ index 0000000..a1b2c3d 100644
 ```
 <!-- HERO:END -->
 
+<!-- ALERTS:START -->
+> [!NOTE]
+> Now building **SiteReel**, **CluedIn**.
+
+> [!TIP]
+> Open to collabs. Say hi through any link above.
+<!-- ALERTS:END -->
+
+<!-- GRAPH:START -->
+```mermaid
+gitGraph
+   commit id: "idea"
+   branch "sitereel"
+   checkout "sitereel"
+   commit id: "sitereel: building"
+   checkout main
+   branch "create-fs-app"
+   checkout "create-fs-app"
+   commit id: "create-fs-app: live"
+   checkout main
+   merge "create-fs-app" tag: "v3.2.0"
+   branch "packurbag"
+   checkout "packurbag"
+   commit id: "packurbag: live"
+   checkout main
+   merge "packurbag" tag: "v1.3.0"
+   branch "tunwarden"
+   checkout "tunwarden"
+   commit id: "tunwarden: live"
+   checkout main
+   merge "tunwarden" tag: "v0.1.0"
+   commit id: "Open to collabs" tag: "now"
+```
+<!-- GRAPH:END -->
+
 <!-- COMMITS:START -->
 ```console
 $ git log --oneline
@@ -33,9 +68,19 @@ ddf9b87 packurbag: Release 1.3.0: document preview, lighter app, website redesig
 7811d56 packurbag: fix(android): use path="." in data extraction rules so release lint …  (3d)
 d7cc2b8 create-fs-app: chore: cleanup and CI that runs only what changed  (3d)
 15233ba create-fs-app: fix(templates): vitest 3.2 so npm 10 on Node 22 can install; app…  (3d)
-# live · updated 2026-12-09 03:25 UTC
+# live · updated 2026-12-09 03:37 UTC
 ```
 <!-- COMMITS:END -->
+
+<!-- STAT:START -->
+```console
+$ git diff --stat HEAD@{30.days.ago}
+ create-fs-app |  22219 ++++++++++++++++++++++++----
+ blink         |  20570 ++++++++++++++++++++------
+ packurbag     |  16297 +++++++++++++++++++--
+ 3 repos changed, 48,900 insertions(+), 10,186 deletions(-)
+```
+<!-- STAT:END -->
 
 ### Projects
 

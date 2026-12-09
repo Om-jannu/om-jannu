@@ -59,5 +59,7 @@
   "diff_removed": [
     "an idea in a notebook",
     "a stack I had to learn first"
-  ]
+  ],
+  "stat_days": 30,
+  "stat_repos": 5
 }

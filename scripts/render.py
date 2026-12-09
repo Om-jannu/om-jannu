@@ -118,6 +118,79 @@ def recent_repos_table():
     return "| Repo | What it does | Language | Last push |\n|---|---|---|---|\n" + "\n".join(rows)
 
 
+
+def alerts_block():
+    now = ", ".join(f"**{x.strip()}**" for x in CFG["now"].replace(" and ", ",").split(",") if x.strip())
+    return f"> [!NOTE]\n> Now building {now}.\n\n> [!TIP]\n> {CFG['open_to']}. Say hi through any link above."
+
+
+def latest_tag(url):
+    """Latest GitHub release tag for a public project, or None."""
+    if not url:
+        return None
+    try:
+        return api(url.replace("https://github.com/", "https://api.github.com/repos/") + "/releases/latest")["tag_name"]
+    except Exception:
+        return None
+
+
+def graph_block():
+    L = ["```mermaid", "gitGraph", '   commit id: "idea"']
+    for p in CFG["projects"][:4]:
+        name = p["name"]
+        tag = latest_tag(p.get("url")) if p["status"] == "live" else None
+        L += [f'   branch "{name}"', f'   checkout "{name}"', f'   commit id: "{name}: {p["status"]}"']
+        L.append("   checkout main")
+        if p["status"] == "live":
+            L.append(f'   merge "{name}"' + (f' tag: "{tag}"' if tag else ""))
+    L += [f'   commit id: "{CFG["open_to"]}" tag: "now"', "```"]
+    return "\n".join(L)
+
+
+def stat_block():
+    """Net `git diff --stat` per repo over the last N days, from the GitHub compare API."""
+    days = CFG.get("stat_days", 30)
+    since = (datetime.now(timezone.utc) - __import__("datetime").timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        repos = api(f"https://api.github.com/users/{CFG['github_user']}/repos?per_page=100&sort=pushed")
+    except Exception as e:
+        print(f"stat fetch failed ({e})", file=sys.stderr)
+        return None
+    skip = {n.lower() for n in CFG.get("table_exclude", [])}
+    rows = []
+    for r in repos:
+        if r["fork"] or r["pushed_at"] < since or r["name"].lower() in skip:
+            continue
+        try:
+            commits = api(f"https://api.github.com/repos/{r['full_name']}/commits?since={since}&author={CFG['github_user']}&per_page=100")
+            if not commits:
+                continue
+            base = commits[-1]["parents"][0]["sha"] if commits[-1]["parents"] else None
+            if not base:
+                continue
+            cmp = api(f"https://api.github.com/repos/{r['full_name']}/compare/{base}...{commits[0]['sha']}")
+        except Exception:
+            continue
+        add = sum(f["additions"] for f in cmp["files"])
+        dele = sum(f["deletions"] for f in cmp["files"])
+        rows.append((r["name"], add, dele))
+        if len(rows) >= CFG.get("stat_repos", 5):
+            break
+    rows.sort(key=lambda x: -(x[1] + x[2]))
+    if not rows:
+        return "```console\n$ git diff --stat\n(no public changes in the last %d days)\n```" % days
+    width = max(len(n) for n, _, _ in rows)
+    peak = max(a + d for _, a, d in rows)
+    L = ["```console", f"$ git diff --stat HEAD@{{{days}.days.ago}}"]
+    for n, a, d in rows:
+        bar = max(1, round(28 * (a + d) / peak))
+        plus = round(bar * a / (a + d)) if a + d else 0
+        L.append(f" {n:<{width}} | {a + d:>6} {'+' * plus}{'-' * (bar - plus)}")
+    ta, td = sum(r[1] for r in rows), sum(r[2] for r in rows)
+    L += [f" {len(rows)} repos changed, {ta:,} insertions(+), {td:,} deletions(-)", "```"]
+    return "\n".join(L)
+
+
 def fill(text, name, content):
     a, b = f"<!-- {name}:START -->", f"<!-- {name}:END -->"
     if content is None or a not in text or b not in text:
@@ -132,6 +205,9 @@ if __name__ == "__main__":
     text = fill(text, "HERO", diff_block())
     if feed is not None:  # keep the previous commits block if GitHub could not be reached
         text = fill(text, "COMMITS", commits_block(feed, stamp))
+    text = fill(text, "ALERTS", alerts_block())
+    text = fill(text, "GRAPH", graph_block())
+    text = fill(text, "STAT", stat_block())
     text = fill(text, "PROJECTS", projects_table())
     text = fill(text, "REPOS", recent_repos_table())
     README.write_text(text, encoding="utf-8")
