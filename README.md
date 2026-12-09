@@ -1,51 +1,63 @@
-
-<h1 align="center">Hii there!<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-  I am Om Jannu
-</h1>
- <img alt="om_visitor_count" src="https://komarev.com/ghpvc/?username=your-github-om-jannu&color=blueviolet"/>
-</h3>
-<p>Hey there, I'm Om Jannu, a code enthusiast on a mission to turn ideas into digital magic! When I'm not crafting software, you'll find me exploring tech trends and geeking out over new releases. Let's build something awesome together! 💻✨</p> 
-
-<!-- find me here -->
 <p align="center">
-  <a margin="1rem" target="blank" href="https://docs.google.com/forms/d/e/1FAIpQLSdMAJjhgMi3qW1TyZsGkBraJWrzD3laR3OBTGbZ4T7JOxySHQ/viewform?usp=sf_link"><img align="center" src="resources/gmail.png" alt="facebook-om" padding="0.5rem" height="40" width="40" /></a>
-  <a margin="1rem" target="blank" href="https://www.linkedin.com/in/om-jannu-60a004218/" ><img align="center" src="resources/linkedin.png" alt="linkedin-om" padding="0.5rem" height="40" width="40" /></a>
-  <a margin="1rem" target="blank" href="https://www.instagram.com/om_j27/" ><img align="center" src="resources/instagram.png" alt="instagram-om" padding="0.5rem" height="40" width="40" /></a>
-  <a margin="1rem" target="blank" href=https://twitter.com/OmJannu" ><img align="center" src="resources/twitter.png" alt="twitter-om" padding="0.5rem" height="40" width="40" /></a>
+  <a href="https://www.linkedin.com/in/om-jannu-60a004218/">LinkedIn</a> ·
+  <a href="https://twitter.com/OmJannu">Twitter</a> ·
+  <a href="https://www.instagram.com/om_j27/">Instagram</a> ·
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSdMAJjhgMi3qW1TyZsGkBraJWrzD3laR3OBTGbZ4T7JOxySHQ/viewform">Contact</a>
 </p>
 
-## languages and Tools :
-<p align="center">
-  <img align="center" src="resources/html-5.png" alt="html" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/css.png" alt="css" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/sass.svg" alt="sass" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/js.png" alt="js" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/c++.png" alt="js" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/c.png" alt="js" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/java.png" alt="js" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/nodejs.svg" alt="nodejs" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/react.svg" alt="react" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/python.png" alt="python" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/mysql.svg" alt="mysql" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/vscode.svg" alt="vscode" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/linux.png" alt="linux" padding="0.5rem" height="40" width="40"/>
-  <img align="center" src="resources/git.png" alt="git" padding="0.5rem" height="40" width="40"/>
-</p>
+<!-- HERO:START -->
+```diff
+diff --git a/idea.md b/om-jannu.md
+index 0000000..a1b2c3d 100644
+@@ -1,2 +1,5 @@ about
+- an idea in a notebook
+- a stack I had to learn first
++ name:     Om Jannu
++ role:     Builder. Ideas to working software.
++ how:      AI-assisted, any stack
++ now:      SiteReel, CluedIn
++ open_to:  Open to collabs
+@@ -2,0 +6,4 @@ projects
++ sitereel        building
++ create-fs-app   live
++ packurbag       live
++ tunwarden       live
+\ No newline at end of file
+```
+<!-- HERO:END -->
 
- ## 🔥Streaks
-<p align="center">
-<a href="https://github.com/om-jannu/github-readme-streak-stats">
-    <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="omjannu's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=om-jannu&theme=monokai-metallian&hide_border=true"/>
-  </a>
-  <!-- 🔥 Get streak stats for your profile at "https://git.io/streak-stats" -->
-</p>
+<!-- COMMITS:START -->
+```console
+$ git log --oneline
+ddf9b87 packurbag: Release 1.3.0: document preview, lighter app, website redesign  (2d)
+7811d56 packurbag: fix(android): use path="." in data extraction rules so release lint …  (3d)
+d7cc2b8 create-fs-app: chore: cleanup and CI that runs only what changed  (3d)
+15233ba create-fs-app: fix(templates): vitest 3.2 so npm 10 on Node 22 can install; app…  (3d)
+# live · updated 2026-12-09 03:25 UTC
+```
+<!-- COMMITS:END -->
 
-## My github stats:
-  <br/>
-    <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="DenverCoder1's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=om-jannu&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="DenverCoder1's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=om-jannu&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook" height="192px"/></a>
-                                                                                  
+### Projects
 
+<!-- PROJECTS:START -->
+| Project | Status | What it does |
+|---|---|---|
+| sitereel (private) | building | Record your own website, edit it with zoom and spotlight effects, export an MP4 or GIF |
+| [create-fs-app](https://github.com/Om-jannu/create-fs-app) | live | Full-stack TypeScript monorepo (frontend, backend, database) from one command |
+| [packurbag](https://github.com/Om-jannu/packurbag) | live | Free, ad-free Android travel planner with encrypted travel documents |
+| [tunwarden](https://github.com/Om-jannu/tunwarden) | live | Keeps SSH and cloud tunnels running and reconnects them |
+<!-- PROJECTS:END -->
 
-                                                                                                   
+<details>
+<summary>More recent repos (auto-updated)</summary>
 
+<!-- REPOS:START -->
+| Repo | What it does | Language | Last push |
+|---|---|---|---|
+| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 2d ago |
+| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 2d ago |
+| [create-fs-app](https://github.com/Om-jannu/create-fs-app) | Create a full-stack TypeScript monorepo from one command: a frontend, a backend and a database, already… | TypeScript | 3d ago |
+| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 10d ago |
+<!-- REPOS:END -->
+
+</details>

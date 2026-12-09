@@ -1,0 +1,63 @@
+{
+  "github_user": "Om-jannu",
+  "profile_repo": "Om-jannu/om-jannu",
+  "name": "Om Jannu",
+  "role": "Builder. Ideas to working software.",
+  "how": "AI-assisted, any stack",
+  "now": "SiteReel and CluedIn",
+  "open_to": "Open to collabs",
+  "session": "om-jannu",
+  "windows": [
+    "about",
+    "projects",
+    "contact"
+  ],
+  "projects": [
+    {
+      "name": "sitereel",
+      "status": "building",
+      "line": "Record, edit, export",
+      "url": "",
+      "desc": "Record your own website, edit it with zoom and spotlight effects, export an MP4 or GIF"
+    },
+    {
+      "name": "create-fs-app",
+      "status": "live",
+      "line": "Full-stack, one command",
+      "url": "https://github.com/Om-jannu/create-fs-app",
+      "desc": "Full-stack TypeScript monorepo (frontend, backend, database) from one command"
+    },
+    {
+      "name": "packurbag",
+      "status": "live",
+      "line": "Android travel planner",
+      "url": "https://github.com/Om-jannu/packurbag",
+      "desc": "Free, ad-free Android travel planner with encrypted travel documents"
+    },
+    {
+      "name": "tunwarden",
+      "status": "live",
+      "line": "Keeps tunnels running",
+      "url": "https://github.com/Om-jannu/tunwarden",
+      "desc": "Keeps SSH and cloud tunnels running and reconnects them"
+    }
+  ],
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/om-jannu-60a004218/",
+    "Twitter": "https://twitter.com/OmJannu",
+    "Instagram": "https://www.instagram.com/om_j27/",
+    "Contact": "https://docs.google.com/forms/d/e/1FAIpQLSdMAJjhgMi3qW1TyZsGkBraJWrzD3laR3OBTGbZ4T7JOxySHQ/viewform"
+  },
+  "feed_fallback": [],
+  "table_repos": 4,
+  "table_exclude": [
+    "om-jannu",
+    "create-fs-app-web",
+    "create-fs-app-templates"
+  ],
+  "table_max_age_days": 365,
+  "diff_removed": [
+    "an idea in a notebook",
+    "a stack I had to learn first"
+  ]
+}
