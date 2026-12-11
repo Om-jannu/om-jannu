@@ -64,11 +64,11 @@ gitGraph
 <!-- COMMITS:START -->
 ```console
 $ git log --oneline
-ddf9b87 packurbag: Release 1.3.0: document preview, lighter app, website redesign  (4d)
-7811d56 packurbag: fix(android): use path="." in data extraction rules so release lint …  (4d)
-d7cc2b8 create-fs-app: chore: cleanup and CI that runs only what changed  (5d)
-15233ba create-fs-app: fix(templates): vitest 3.2 so npm 10 on Node 22 can install; app…  (5d)
-# live · updated 2026-12-10 18:02 UTC
+ddf9b87 packurbag: Release 1.3.0: document preview, lighter app, website redesign  (5d)
+7811d56 packurbag: fix(android): use path="." in data extraction rules so release lint …  (5d)
+d7cc2b8 create-fs-app: chore: cleanup and CI that runs only what changed  (6d)
+15233ba create-fs-app: fix(templates): vitest 3.2 so npm 10 on Node 22 can install; app…  (6d)
+# live · updated 2026-12-11 19:26 UTC
 ```
 <!-- COMMITS:END -->
 
@@ -99,10 +99,10 @@ $ git diff --stat HEAD@{30.days.ago}
 <!-- REPOS:START -->
 | Repo | What it does | Language | Last push |
 |---|---|---|---|
-| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 3d ago |
-| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 4d ago |
-| [create-fs-app](https://github.com/Om-jannu/create-fs-app) | Create a full-stack TypeScript monorepo from one command: a frontend, a backend and a database, already… | TypeScript | 4d ago |
-| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 12d ago |
+| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 2h ago |
+| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 5d ago |
+| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 5d ago |
+| [create-fs-app](https://github.com/Om-jannu/create-fs-app) | Create a full-stack TypeScript monorepo from one command: a frontend, a backend and a database, already… | TypeScript | 5d ago |
 <!-- REPOS:END -->
 
 </details>
