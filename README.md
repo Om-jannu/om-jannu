@@ -56,7 +56,7 @@ gitGraph
    checkout "tunwarden"
    commit id: "tunwarden: live"
    checkout main
-   merge "tunwarden" tag: "v0.1.0"
+   merge "tunwarden" tag: "v0.2.0-rc.1"
    commit id: "Open to collabs" tag: "now"
 ```
 <!-- GRAPH:END -->
@@ -64,21 +64,22 @@ gitGraph
 <!-- COMMITS:START -->
 ```console
 $ git log --oneline
-ddf9b87 packurbag: Release 1.3.0: document preview, lighter app, website redesign  (5d)
-7811d56 packurbag: fix(android): use path="." in data extraction rules so release lint …  (5d)
-d7cc2b8 create-fs-app: chore: cleanup and CI that runs only what changed  (6d)
-15233ba create-fs-app: fix(templates): vitest 3.2 so npm 10 on Node 22 can install; app…  (6d)
-# live · updated 2026-12-11 19:26 UTC
+de15e42 tunwarden: Stabilize Windows E2E and disable drag-drop  (12h)
+39913fe tunwarden: ci: improve E2E test reliability and diagnostics  (1d)
+c79097d tunwarden: feat: refactor Tunwarden to generic tunnel manager with e2e testing  (1d)
+ddf9b87 packurbag: Release 1.3.0: document preview, lighter app, website redesign  (6d)
+# live · updated 2026-12-12 18:02 UTC
 ```
 <!-- COMMITS:END -->
 
 <!-- STAT:START -->
 ```console
 $ git diff --stat HEAD@{30.days.ago}
- create-fs-app |  22219 ++++++++++++++++++++++++----
- blink         |  20570 ++++++++++++++++++++------
- packurbag     |  16297 +++++++++++++++++++--
- 3 repos changed, 48,900 insertions(+), 10,186 deletions(-)
+ Sitereel      |  25311 ++++++++++++++--------------
+ create-fs-app |  22219 +++++++++++++++++++++----
+ blink         |  20570 ++++++++++++++++++-----
+ packurbag     |  16297 ++++++++++++++++--
+ 4 repos changed, 61,971 insertions(+), 22,426 deletions(-)
 ```
 <!-- STAT:END -->
 
@@ -100,9 +101,9 @@ $ git diff --stat HEAD@{30.days.ago}
 | Repo | What it does | Language | Last push |
 |---|---|---|---|
 | [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 2h ago |
+| [Sitereel](https://github.com/Om-jannu/Sitereel) | Record your own website, edit it with zoom/spotlight/arrow/callout effects and cuts, export an MP4 or GIF… | TypeScript | 7h ago |
 | [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 5d ago |
-| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 5d ago |
-| [create-fs-app](https://github.com/Om-jannu/create-fs-app) | Create a full-stack TypeScript monorepo from one command: a frontend, a backend and a database, already… | TypeScript | 5d ago |
+| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 6d ago |
 <!-- REPOS:END -->
 
 </details>
