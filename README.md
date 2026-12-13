@@ -64,11 +64,11 @@ gitGraph
 <!-- COMMITS:START -->
 ```console
 $ git log --oneline
-de15e42 tunwarden: Stabilize Windows E2E and disable drag-drop  (12h)
-39913fe tunwarden: ci: improve E2E test reliability and diagnostics  (1d)
-c79097d tunwarden: feat: refactor Tunwarden to generic tunnel manager with e2e testing  (1d)
-ddf9b87 packurbag: Release 1.3.0: document preview, lighter app, website redesign  (6d)
-# live · updated 2026-12-12 18:02 UTC
+e6a0e28 tunwarden: Version 0.2.0-rc.2  (1d)
+435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (1d)
+e140bc9 tunwarden: Add promo video sources  (1d)
+0aad155 Sitereel: add FSL-1.1-MIT license (#7)  (1d)
+# live · updated 2026-12-13 17:32 UTC
 ```
 <!-- COMMITS:END -->
 
@@ -100,10 +100,10 @@ $ git diff --stat HEAD@{30.days.ago}
 <!-- REPOS:START -->
 | Repo | What it does | Language | Last push |
 |---|---|---|---|
-| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 2h ago |
-| [Sitereel](https://github.com/Om-jannu/Sitereel) | Record your own website, edit it with zoom/spotlight/arrow/callout effects and cuts, export an MP4 or GIF… | TypeScript | 7h ago |
-| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 5d ago |
-| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 6d ago |
+| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 1d ago |
+| [Sitereel](https://github.com/Om-jannu/Sitereel) | Record your own website, edit it with zoom/spotlight/arrow/callout effects and cuts, export an MP4 or GIF… | TypeScript | 1d ago |
+| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 6d ago |
+| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 7d ago |
 <!-- REPOS:END -->
 
 </details>
