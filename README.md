@@ -64,11 +64,11 @@ gitGraph
 <!-- COMMITS:START -->
 ```console
 $ git log --oneline
-e6a0e28 tunwarden: Version 0.2.0-rc.2  (2d)
-435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (2d)
-e140bc9 tunwarden: Add promo video sources  (2d)
-0aad155 Sitereel: add FSL-1.1-MIT license (#7)  (2d)
-# live · updated 2026-12-14 19:02 UTC
+e6a0e28 tunwarden: Version 0.2.0-rc.2  (3d)
+435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (3d)
+e140bc9 tunwarden: Add promo video sources  (3d)
+0aad155 Sitereel: add FSL-1.1-MIT license (#7)  (3d)
+# live · updated 2026-12-15 22:58 UTC
 ```
 <!-- COMMITS:END -->
 
@@ -100,10 +100,10 @@ $ git diff --stat HEAD@{30.days.ago}
 <!-- REPOS:START -->
 | Repo | What it does | Language | Last push |
 |---|---|---|---|
-| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 2d ago |
-| [Sitereel](https://github.com/Om-jannu/Sitereel) | Record your own website, edit it with zoom/spotlight/arrow/callout effects and cuts, export an MP4 or GIF… | TypeScript | 2d ago |
-| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 8d ago |
-| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 8d ago |
+| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 3d ago |
+| [Sitereel](https://github.com/Om-jannu/Sitereel) | Record your own website, edit it with zoom/spotlight/arrow/callout effects and cuts, export an MP4 or GIF… | TypeScript | 3d ago |
+| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 9d ago |
+| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 9d ago |
 <!-- REPOS:END -->
 
 </details>
