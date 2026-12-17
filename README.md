@@ -64,11 +64,11 @@ gitGraph
 <!-- COMMITS:START -->
 ```console
 $ git log --oneline
-e6a0e28 tunwarden: Version 0.2.0-rc.2  (3d)
-435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (4d)
-e140bc9 tunwarden: Add promo video sources  (3d)
+e6a0e28 tunwarden: Version 0.2.0-rc.2  (4d)
+435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (5d)
+e140bc9 tunwarden: Add promo video sources  (4d)
 0aad155 Sitereel: add FSL-1.1-MIT license (#7)  (4d)
-# live · updated 2026-12-16 14:16 UTC
+# live · updated 2026-12-17 09:43 UTC
 ```
 <!-- COMMITS:END -->
 
@@ -100,10 +100,10 @@ $ git diff --stat HEAD@{30.days.ago}
 <!-- REPOS:START -->
 | Repo | What it does | Language | Last push |
 |---|---|---|---|
-| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 3d ago |
+| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 4d ago |
 | [Sitereel](https://github.com/Om-jannu/Sitereel) | Record your own website, edit it with zoom/spotlight/arrow/callout effects and cuts, export an MP4 or GIF… | TypeScript | 4d ago |
-| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 9d ago |
-| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 9d ago |
+| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 10d ago |
+| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 10d ago |
 <!-- REPOS:END -->
 
 </details>
