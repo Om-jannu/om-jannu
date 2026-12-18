@@ -64,22 +64,20 @@ gitGraph
 <!-- COMMITS:START -->
 ```console
 $ git log --oneline
-e6a0e28 tunwarden: Version 0.2.0-rc.2  (4d)
-435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (5d)
-e140bc9 tunwarden: Add promo video sources  (4d)
-0aad155 Sitereel: add FSL-1.1-MIT license (#7)  (4d)
-# live · updated 2026-12-17 09:43 UTC
+e6a0e28 tunwarden: Version 0.2.0-rc.2  (5d)
+435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (6d)
+e140bc9 tunwarden: Add promo video sources  (5d)
+b2cfe1c tunwarden: chore: bump version to 0.2.0 and add release notes automation  (6d)
+# live · updated 2026-12-18 09:29 UTC
 ```
 <!-- COMMITS:END -->
 
 <!-- STAT:START -->
 ```console
 $ git diff --stat HEAD@{30.days.ago}
- Sitereel      |  25311 ++++++++++++++--------------
- create-fs-app |  22219 +++++++++++++++++++++----
- blink         |  20570 ++++++++++++++++++-----
- packurbag     |  16297 ++++++++++++++++--
- 4 repos changed, 61,971 insertions(+), 22,426 deletions(-)
+ create-fs-app |  22219 ++++++++++++++++++++++++----
+ packurbag     |  16297 +++++++++++++++++++--
+ 2 repos changed, 33,135 insertions(+), 5,381 deletions(-)
 ```
 <!-- STAT:END -->
 
@@ -100,10 +98,9 @@ $ git diff --stat HEAD@{30.days.ago}
 <!-- REPOS:START -->
 | Repo | What it does | Language | Last push |
 |---|---|---|---|
-| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 4d ago |
-| [Sitereel](https://github.com/Om-jannu/Sitereel) | Record your own website, edit it with zoom/spotlight/arrow/callout effects and cuts, export an MP4 or GIF… | TypeScript | 4d ago |
-| [blink](https://github.com/Om-jannu/blink) | A privacy-first, zero-knowledge file and text sharing application with burn-after-read functionality. | TypeScript | 10d ago |
-| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 10d ago |
+| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 5d ago |
+| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 11d ago |
+| [create-fs-app](https://github.com/Om-jannu/create-fs-app) | Create a full-stack TypeScript monorepo from one command: a frontend, a backend and a database, already… | TypeScript | 12d ago |
 <!-- REPOS:END -->
 
 </details>
