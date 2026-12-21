@@ -147,6 +147,47 @@ def graph_block():
     return "\n".join(L)
 
 
+def neofetch_block():
+    """Avatar as braille art next to profile facts and live GitHub numbers (diff block, so GitHub colours it green)."""
+    try:
+        u = api(f"https://api.github.com/users/{CFG['github_user']}")
+        repos = api(f"https://api.github.com/users/{CFG['github_user']}/repos?per_page=100")
+    except Exception as e:
+        print(f"neofetch fetch failed ({e})", file=sys.stderr)
+        return None
+    art = (Path(__file__).parent / "avatar.txt").read_text(encoding="utf-8").splitlines()
+    now = datetime.now(timezone.utc)
+    created = datetime.fromisoformat(u["created_at"].replace("Z", "+00:00"))
+    months = (now.year - created.year) * 12 + now.month - created.month
+    stars = sum(r["stargazers_count"] for r in repos)
+    site = (u.get("blog") or "").replace("https://", "")
+    insta = CFG["links"]["Instagram"].replace("https://www.", "").rstrip("/")
+    facts = [("header", f"{CFG['github_user']}@github"),
+             ("OS", "macOS"), ("Uptime", f"{months // 12} years, {months % 12} months"),
+             ("Name", CFG["name"]), ("Role", CFG["role"].rstrip(".").split(".")[0]), ("How", CFG["how"]),
+             ("Now", CFG["now"].replace(" and ", ", ")), ("Open to", CFG["open_to"].replace("Open to ", "")),
+             ("header", "Contact"), ("Website", site), ("Instagram", insta), ("Location", (u.get("location") or "").title()),
+             ("header", "GitHub Stats"), ("Repos", u["public_repos"]), ("Stars", stars), ("Followers", u["followers"]), ("Following", u["following"])]
+    # YAML block: GitHub colours "key:" green and the value blue, so art + label render green, values blue.
+    width = 46
+    n = max(len(art), len(facts))
+    off = (n - len(art)) // 2
+    out = ["```yaml"]
+    for i in range(n):
+        a = art[i - off] if 0 <= i - off < len(art) else "\u2800" * len(art[0])
+        k, v = facts[i] if i < len(facts) else ("", "")
+        if k == "header":
+            label = f"\u2500 {v}"
+            out.append(f"{a}  {label}: " + "\u2500" * (width - len(label) - 2))
+        elif k:
+            v = str(v)
+            out.append(f"{a}  {k}: " + "." * (width - len(k) - len(v) - 3) + f" {v}")
+        else:
+            out.append(f"{a}  _:")
+    out.append("```")
+    return "\n".join(out)
+
+
 def stat_block():
     """Net `git diff --stat` per repo over the last N days, from the GitHub compare API."""
     days = CFG.get("stat_days", 30)
@@ -205,8 +246,7 @@ if __name__ == "__main__":
     text = fill(text, "HERO", diff_block())
     if feed is not None:  # keep the previous commits block if GitHub could not be reached
         text = fill(text, "COMMITS", commits_block(feed, stamp))
-    text = fill(text, "ALERTS", alerts_block())
-    text = fill(text, "GRAPH", graph_block())
+    text = fill(text, "NEOFETCH", neofetch_block())
     text = fill(text, "STAT", stat_block())
     text = fill(text, "PROJECTS", projects_table())
     text = fill(text, "REPOS", recent_repos_table())
