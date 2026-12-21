@@ -64,20 +64,21 @@ gitGraph
 <!-- COMMITS:START -->
 ```console
 $ git log --oneline
-e6a0e28 tunwarden: Version 0.2.0-rc.2  (7d)
-435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (8d)
-e140bc9 tunwarden: Add promo video sources  (7d)
-b2cfe1c tunwarden: chore: bump version to 0.2.0 and add release notes automation  (8d)
-# live · updated 2026-12-20 09:17 UTC
+45795e4 tunwarden: Version 0.2.0  (1d)
+e6a0e28 tunwarden: Version 0.2.0-rc.2  (8d)
+435e3cb tunwarden: feat(client): add protocol version negotiation for daemon compatibil…  (9d)
+e140bc9 tunwarden: Add promo video sources  (8d)
+# live · updated 2026-12-21 10:27 UTC
 ```
 <!-- COMMITS:END -->
 
 <!-- STAT:START -->
 ```console
 $ git diff --stat HEAD@{30.days.ago}
- create-fs-app |  22240 ++++++++++++++++++++++++----
- packurbag     |  16297 +++++++++++++++++++--
- 2 repos changed, 33,156 insertions(+), 5,381 deletions(-)
+ DigiInjector  |  28889 ++++++++++++++++++++++++----
+ create-fs-app |  22240 +++++++++++++++++++---
+ packurbag     |  16297 ++++++++++++++--
+ 3 repos changed, 58,268 insertions(+), 9,158 deletions(-)
 ```
 <!-- STAT:END -->
 
@@ -98,9 +99,10 @@ $ git diff --stat HEAD@{30.days.ago}
 <!-- REPOS:START -->
 | Repo | What it does | Language | Last push |
 |---|---|---|---|
-| [create-fs-app](https://github.com/Om-jannu/create-fs-app) | Create a full-stack TypeScript monorepo from one command: a frontend, a backend and a database, already… | TypeScript | 5m ago |
-| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 2h ago |
-| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 3h ago |
+| [DigiInjector](https://github.com/Om-jannu/DigiInjector) | No-code Digispark (ATtiny85) DigiKeyboard sketch builder — build, compile in-browser, and flash over WebUSB… | C | 14h ago |
+| [create-fs-app](https://github.com/Om-jannu/create-fs-app) | Create a full-stack TypeScript monorepo from one command: a frontend, a backend and a database, already… | TypeScript | 1d ago |
+| [packurbag](https://github.com/Om-jannu/packurbag) | Free, ad-free Android travel planner: trips, packing, budget, SOS, and travel documents encrypted on your… | Dart | 1d ago |
+| [tunwarden](https://github.com/Om-jannu/tunwarden) | Keeps your SSH and cloud tunnels running. Starts them, checks they really listen, reconnects drops, and tells… | Rust | 1d ago |
 <!-- REPOS:END -->
 
 </details>
